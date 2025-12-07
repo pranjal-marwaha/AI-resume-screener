@@ -1,0 +1,72 @@
+1. Data Science / Machine Learning Engineer
+
+Job Description:
+We are looking for a skilled Data Scientist to build predictive models and drive insights from large datasets.
+
+Responsibilities:
+
+Clean and preprocess large datasets.
+
+Build and train ML models using Python, scikit-learn, and TensorFlow.
+
+Perform data visualization and statistical analysis.
+
+Work with stakeholders to identify business opportunities through data.
+
+Required Skills:
+
+Python, Pandas, NumPy, Scikit-learn
+
+Machine Learning, Deep Learning, Statistics
+
+SQL, Data Visualization (Matplotlib/Seaborn)
+
+Minimum Experience: 2–8 years
+
+
+2. Software Developer / Backend Engineer
+
+Job Description:
+We are seeking a Backend Software Developer to design and develop scalable server-side systems.
+
+Responsibilities:
+
+Develop APIs and microservices using Java or Python.
+
+Work with databases like MySQL or PostgreSQL.
+
+Collaborate with frontend and DevOps teams for deployment.
+
+Required Skills:
+
+Java, Spring Boot, REST APIs
+
+SQL, Git, Docker, AWS
+
+Strong debugging and problem-solving skills
+
+Minimum Experience: 1–6 years
+
+
+3. Web Developer / Frontend Developer
+
+Job Description:
+We are hiring a Frontend Web Developer to build responsive and interactive web interfaces.
+
+Responsibilities:
+
+Create modern, mobile-friendly web pages using HTML, CSS, and JavaScript.
+
+Collaborate with backend developers to integrate APIs.
+
+Optimize performance and accessibility.
+
+Required Skills:
+
+React, Angular, or Vue.js
+
+HTML5, CSS3, JavaScript (ES6+)
+
+Responsive Design, Git
+
+Minimum Experience: 1–5 years
